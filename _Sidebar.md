@@ -9,5 +9,4 @@
 - [Installation](Installation)
 - [Quick Start](Quick-Start)
 - [Custom Content in Dialogs](Custom-Content-in-Dialogs)
-- [Requirements](Requirements)
 - [License](License)
