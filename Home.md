@@ -14,9 +14,9 @@ To start using Deskit, check out the [Installation](/Installation) guide for set
 
 Explore the latest updates and improvements in Deskit:
 
-- **[Version 1.3.0 (Latest)](/1.3.0)**: File information system, clipboard integration, and enhanced user experience features.
-- **[Version 1.2.1](/1.2.1)**: Minor text styling updates and removal of hardcoded dialog dimensions.
-- **[Version 1.2.0](/1.2.0)**: Major enhancements including scrollbars, custom icons, and improved file system navigation.
+- **[Version 1.3.0 (Latest)](/https://github.com/zahid4kh/deskit/wiki/1.3.0)**: File information system, clipboard integration, and enhanced user experience features.
+- **[Version 1.2.1](/https://github.com/zahid4kh/deskit/wiki/1.2.1)**: Minor text styling updates and removal of hardcoded dialog dimensions.
+- **[Version 1.2.0](/https://github.com/zahid4kh/deskit/wiki/1.2.0)**: Major enhancements including scrollbars, custom icons, and improved file system navigation.
 
 ## Key Features
 
