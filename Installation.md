@@ -141,9 +141,8 @@ fun TestDeskit() {
 
 If you encounter issues during installation:
 
-1. Check the [GitHub Issues](https://github.com/zahid4kh/deskit/issues) for known problems
-2. Create a new issue if your problem isn't already reported
-3. Include your Gradle files and error messages when reporting issues
+1. Create a new issue if your problem isn't already reported
+2. Include your Gradle files and error messages when reporting issues
 
 ## Next Steps
 
