@@ -9,4 +9,5 @@
 - [Installation](Installation)
 - [Quick Start](Quick-Start)
 - [Custom Content in Dialogs](Custom-Content-in-Dialogs)
+- [API Documentation](https://zahid4kh.github.io/deskit/)
 - [License](License)
