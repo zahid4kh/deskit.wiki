@@ -297,8 +297,6 @@ fun DeskitDemo() {
 Now that you've seen the basics, explore these advanced topics:
 
 - [Custom Content in Dialogs](Custom-Content-in-Dialogs) - Learn how to create complex dialog layouts
-- [API Documentation](API-Documentation) - Detailed parameter references
-- [Features](Features) - Complete feature overview
 
 ## Tips for Success
 
