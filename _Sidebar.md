@@ -6,10 +6,10 @@
 - [Version 1.2.0](1.2.0)
 
 ### Documentation
-- [Features](/Features)
-- [Installation](/Installation)
-- [Quick Start](/Quick-Start)
-- [Custom Content in Dialogs](/Custom-Content-in-Dialogs)
-- [API Documentation](/API-Documentation)
-- [Requirements](/Requirements)
-- [License](/License)
+- [Features](Features)
+- [Installation](Installation)
+- [Quick Start](Quick-Start)
+- [Custom Content in Dialogs](Custom-Content-in-Dialogs)
+- [API Documentation](API-Documentation)
+- [Requirements](Requirements)
+- [License](License)
