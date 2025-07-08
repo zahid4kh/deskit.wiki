@@ -1,5 +1,8 @@
 ## Navigation
 
+### Home
+- [Home](Home)
+
 ### Release Notes
 - [Version 1.3.1 (Latest)](1.3.1)
 - [Version 1.3.0](1.3.0)
