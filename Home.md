@@ -1,6 +1,6 @@
 # Deskit Wiki
 
-Welcome to the Deskit Wiki! This is the central page for documentation on the Deskit library, a collection of desktop components I designed for *Compose for Desktop* applications using Kotlin.
+Welcome to the Deskit Wiki! This is the central hub for documentation on the Deskit library, a collection of desktop components designed for *Compose for Desktop* applications using Kotlin.
 
 ## Overview
 
@@ -8,13 +8,14 @@ Deskit provides a set of user-friendly, customizable UI components for file syst
 
 ## Getting Started
 
-To start using Deskit, check out the [Installation](Installation) guide for setup instructions and the [Quick Start](Quick-Start) page for code examples.
+To start using Deskit, check out the [Installation](/Installation) guide for setup instructions and the [Quick Start](/Quick-Start) page for code examples. For detailed API information, visit the [API Documentation](/API-Documentation).
 
 ## Release Notes
 
 Explore the latest updates and improvements in Deskit:
 
-- **[Version 1.3.0 (Latest)](1.3.0)**: File information system, clipboard integration, and enhanced user experience features.
+- **[Version 1.3.1 (Latest)](1.3.1)**: Default Dialog Color System
+- **[Version 1.3.0](1.3.0)**: File information system, clipboard integration, and enhanced user experience features.
 - **[Version 1.2.1](1.2.1)**: Minor text styling updates and removal of hardcoded dialog dimensions.
 - **[Version 1.2.0](1.2.0)**: Major enhancements including scrollbars, custom icons, and improved file system navigation.
 
@@ -25,11 +26,3 @@ Explore the latest updates and improvements in Deskit:
 - **🎨 Rich Visual Experience**: Custom icons, hover effects, and smooth animations  
 - **📱 Responsive Design**: Scrollbars, breadcrumb navigation, and resizable dialogs
 - **⚡ Performance Optimized**: Efficient file handling and memory management
-
-## Contributing
-
-We welcome contributions to Deskit! Please check the [GitHub repository](https://github.com/zahid4kh/deskit) for guidelines on how to contribute.
-
-## License
-
-Deskit is licensed under the MIT License. See the [License](License) page for details.
