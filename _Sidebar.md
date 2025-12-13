@@ -13,4 +13,4 @@
 - [Quick Start](QuickStart)
 - [Custom Content in Dialogs](CustomContentInDialogs)
 - [API Documentation](https://zahid4kh.github.io/deskit/)
-- [License](https://github.com/zahid4kh/deskit/blob/main/LICENSE.txt)
+- [License](License)
