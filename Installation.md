@@ -32,7 +32,7 @@ repositories {
 
 dependencies {
     implementation(compose.desktop.currentOs)
-    implementation("com.github.zahid4kh:deskit:1.3.0")
+    implementation("com.github.zahid4kh:deskit:1.5.0")
 }
 
 kotlin {
@@ -62,16 +62,16 @@ dependencyResolutionManagement {
 ```kotlin
 dependencies {
     implementation(compose.desktop.currentOs)
-    implementation("com.github.zahid4kh:deskit:1.3.0")
+    implementation("com.github.zahid4kh:deskit:1.5.0")
 }
 ```
 
 ## Version Information
 
-### Current Version: 1.3.0
+### Current Version: 1.5.0
 
 ```kotlin
-implementation("com.github.zahid4kh:deskit:1.3.0")
+implementation("com.github.zahid4kh:deskit:1.5.0")
 ```
 
 ### Previous Versions
@@ -79,6 +79,18 @@ implementation("com.github.zahid4kh:deskit:1.3.0")
 If you want to use an older version (no need for that honestly speaking):
 
 ```kotlin
+// Version 1.4.1
+implementation("com.github.zahid4kh:deskit:1.4.1")
+
+// Version 1.4.0
+implementation("com.github.zahid4kh:deskit:1.4.0")
+
+// Version 1.3.1
+implementation("com.github.zahid4kh:deskit:1.3.1")
+
+// Version 1.3.0
+implementation("com.github.zahid4kh:deskit:1.3.0")
+
 // Version 1.2.1
 implementation("com.github.zahid4kh:deskit:1.2.1")
 
