@@ -14,7 +14,8 @@ To start using Deskit, check out the [Installation](/Installation) guide for set
 
 Explore the latest updates and improvements in Deskit:
 
-- **[Version 1.4.1 (Latest)](1.4.1)**: Updated Kotlin and Compose versions to latest.
+- **[Version 1.5.0 (Latest)](1.5.0)**: Places sidebar, sorting, hidden-files toggle, search, path field and keyboard shortcuts.
+- **[Version 1.4.1](1.4.1)**: Updated Kotlin and Compose versions to latest.
 - **[Version 1.4.0](1.4.0)**: Introduced grid-view in files and folders list section.
 - **[Version 1.3.1](1.3.1)**: Default Dialog Color System
 - **[Version 1.3.0](1.3.0)**: File information system, clipboard integration, and enhanced user experience features.
